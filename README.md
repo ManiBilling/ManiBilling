@@ -2,46 +2,61 @@
 
 ### Python | Data Engineering | AI-Assisted Software Development
 
-Calgary, Alberta, Canada
+**Calgary, Alberta, Canada**
 
-I'm an independent technical project lead focused on Python analytics, time-series data processing, event-driven systems, and software reliability.
+I'm an independent technical project lead focused on Python development, time-series data processing, event-driven systems, and software reliability.
 
-I direct and review AI-assisted software development, with an emphasis on data integrity, reproducible workflows, automated testing, and human oversight.
+I define engineering requirements, direct and review AI-assisted implementations, and validate results through automated testing, reproducible workflows, and human oversight.
+
+My development workflow includes **Claude Code and OpenAI Codex**, with an emphasis on data integrity, transparent engineering decisions, and reliable software behavior.
 
 ## Featured Engineering Projects
 
-### [QuantEdge — Engineering Showcase](https://github.com/TheMan10101/quantedge-engineering-showcase)
+### [QuantEdge — Data Engineering Showcase](https://github.com/TheMan10101/quantedge-engineering-showcase)
 
-Independent Python research and analytics system involving more than 250,000 historical time-series records.
+An independent Python market-data research project involving analysis of **more than 250,000 historical five-minute Bitcoin futures observations**. The complete research system and historical dataset remain private.
 
-- Python and pandas data processing
-- Time-series validation and statistical analysis
-- Data-quality controls and reporting
-- Public synthetic demonstration with 10 passing automated tests
-- GitHub Actions continuous integration
+**Public engineering demonstration:**
 
-### [QE Alerts — Engineering Showcase](https://github.com/TheMan10101/qe-alerts-engineering-showcase)
+- Python and pandas time-series data processing
+- Timestamp validation, missing-data detection, and duplicate conflict handling
+- Configurable data-quality checks and reproducible reporting
+- Synthetic 250,000-record scale demonstration
+- Automated `unittest` and `pytest` validation
+- Passing GitHub Actions continuous integration
 
-Independent Python event-detection and notification system.
+The public repository contains independently runnable synthetic examples, not proprietary trading models or strategies.
 
-- Time-series event processing
-- SQLite event storage
-- Duplicate-event suppression and cooldown controls
-- Public synthetic demonstration with 11 passing automated tests
-- GitHub Actions continuous integration
+### [QE Alerts — Event Processing Showcase](https://github.com/TheMan10101/qe-alerts-engineering-showcase)
+
+An independent Python event-monitoring project focused on structured event processing, alert reliability, and data validation.
+
+**Public engineering demonstration:**
+
+- Python event detection and configurable thresholds
+- SQLite-backed observation and event storage
+- Duplicate suppression and conflicting-event rejection
+- Cooldown enforcement and UTC timestamp normalization
+- Transactional persistence and restart recovery
+- **21 passing automated regression tests**
+- Passing GitHub Actions continuous integration
+
+The public repository demonstrates event-processing engineering without exposing private monitoring logic, operational infrastructure, or real notification systems.
 
 ## Technical Focus
 
-**Languages & Data:** Python, pandas, CSV, SQLite, time-series processing
+**Languages & Data:** Python, pandas, SQL/SQLite, CSV, time-series processing
 
-**Engineering:** Automated testing, data validation, Git, GitHub Actions, documentation
+**Software Engineering:** Automated testing, input validation, event-driven processing, Git, GitHub Actions, documentation, reliability
 
-**Tools & Workflow:** OpenAI Codex, AI-assisted engineering, Streamlit, Excel
+**AI-Assisted Development:** Claude Code, OpenAI Codex, requirements definition, implementation review, test-driven verification, human oversight
+
+**Additional Tools:** Streamlit, Excel
 
 ## Current Interests
 
-Applied machine learning, strength training, fitness technology, sensor-data analysis, and reliable data-driven applications.
+Applied machine learning, AI engineering, reliable autonomous systems, fitness technology, sensor-data analysis, and data-driven applications.
 
 ---
 
-*The featured repositories contain original, standalone demonstrations using synthetic data. Complete proprietary applications and sensitive operational details remain private.*
+*The featured repositories contain standalone public demonstrations using synthetic data. Complete proprietary applications, sensitive operational details, real account information, and private research datasets are intentionally excluded.*
