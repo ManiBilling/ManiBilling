@@ -30,7 +30,7 @@ My engineering approach emphasizes measurable performance, reproducible research
 
 ## Featured Projects
 
-### [QuantEdge — Financial Research & Data Engineering](https://github.com/TheMan10101/quantedge-engineering-showcase)
+### [QuantEdge — Financial Research & Data Engineering](https://github.com/ManiBilling/quantedge-engineering-showcase)
 
 Independent Python-based financial market research and data engineering platform.
 
@@ -43,7 +43,7 @@ Independent Python-based financial market research and data engineering platform
 
 The public repository contains independently runnable synthetic engineering demonstrations. Proprietary research, trading strategies and historical datasets remain private.
 
-### [QE Alerts — Event Processing & Monitoring](https://github.com/TheMan10101/qe-alerts-engineering-showcase)
+### [QE Alerts — Event Processing & Monitoring](https://github.com/ManiBilling/qe-alerts-engineering-showcase)
 
 Independent market monitoring and event-driven software project.
 
