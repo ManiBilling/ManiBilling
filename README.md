@@ -1,62 +1,88 @@
 # Mani Billing
 
-### Python | Data Engineering | AI-Assisted Software Development
+### Business · Finance · Data · Artificial Intelligence
 
-**Calgary, Alberta, Canada**
+Calgary, Alberta, Canada
 
-I'm an independent technical project lead focused on Python development, time-series data processing, event-driven systems, and software reliability.
+## Professional Profile
 
-I define engineering requirements, direct and review AI-assisted implementations, and validate results through automated testing, reproducible workflows, and human oversight.
+Business management graduate with corporate experience in commercial pricing, financial reconciliation, project coordination and enterprise financial systems.
 
-My development workflow includes **Claude Code and OpenAI Codex**, with an emphasis on data integrity, transparent engineering decisions, and reliable software behavior.
+Independent technical project lead focused on applying Python, data analytics, artificial intelligence and software automation to complex business and financial problems.
 
-## Featured Engineering Projects
+My engineering approach emphasizes measurable performance, reproducible research, data integrity, automated testing and human oversight.
 
-### [QuantEdge — Data Engineering Showcase](https://github.com/TheMan10101/quantedge-engineering-showcase)
+## Selected Engineering Achievements
 
-An independent Python market-data research project involving analysis of **more than 250,000 historical five-minute Bitcoin futures observations**. The complete research system and historical dataset remain private.
+| Performance Metric | Result |
+|---|---:|
+| Historical market records validated | 284,615 |
+| Timestamp coverage | 100% |
+| Median dataset validation time | 1.74 seconds |
+| Local batch-write time reduction | 96.7% |
+| Byte-identical benchmark comparisons | 150/150 |
+| Strategy parameter grid | 243 configurations |
+| Walk-forward research windows | 26 |
+| Retained simulated trades reconciled | 216 |
+| Targeted automated tests passed | 28/28 |
 
-**Public engineering demonstration:**
+*These results originate from controlled internal research and engineering evaluations of the private QuantEdge project. They are not live trading performance claims or results independently reproduced by the public repositories.*
 
-- Python and pandas time-series data processing
-- Timestamp validation, missing-data detection, and duplicate conflict handling
-- Configurable data-quality checks and reproducible reporting
-- Synthetic 250,000-record scale demonstration
-- Automated `unittest` and `pytest` validation
-- Passing GitHub Actions continuous integration
+## Featured Projects
 
-The public repository contains independently runnable synthetic examples, not proprietary trading models or strategies.
+### [QuantEdge — Financial Research & Data Engineering](https://github.com/TheMan10101/quantedge-engineering-showcase)
 
-### [QE Alerts — Event Processing Showcase](https://github.com/TheMan10101/qe-alerts-engineering-showcase)
+Independent Python-based financial market research and data engineering platform.
 
-An independent Python event-monitoring project focused on structured event processing, alert reliability, and data validation.
+- Historical time-series analysis
+- Systematic market research and backtesting
+- Data validation and performance optimization
+- Financial risk and governance controls
+- Reproducible analytical workflows
+- Automated testing and continuous integration
 
-**Public engineering demonstration:**
+The public repository contains independently runnable synthetic engineering demonstrations. Proprietary research, trading strategies and historical datasets remain private.
 
-- Python event detection and configurable thresholds
-- SQLite-backed observation and event storage
-- Duplicate suppression and conflicting-event rejection
-- Cooldown enforcement and UTC timestamp normalization
-- Transactional persistence and restart recovery
-- **21 passing automated regression tests**
-- Passing GitHub Actions continuous integration
+### [QE Alerts — Event Processing & Monitoring](https://github.com/TheMan10101/qe-alerts-engineering-showcase)
 
-The public repository demonstrates event-processing engineering without exposing private monitoring logic, operational infrastructure, or real notification systems.
+Independent market monitoring and event-driven software project.
 
-## Technical Focus
+- Python-based event processing
+- Multi-timeframe market monitoring
+- SQLite data persistence
+- Event deduplication and cooldown controls
+- Android and Firebase integration in the private application
+- 21 automated regression tests in the public demonstration
 
-**Languages & Data:** Python, pandas, SQL/SQLite, CSV, time-series processing
+The public showcase demonstrates event-processing and persistence techniques without exposing private monitoring rules, account information or operational infrastructure.
 
-**Software Engineering:** Automated testing, input validation, event-driven processing, Git, GitHub Actions, documentation, reliability
+## Professional Capabilities
 
-**AI-Assisted Development:** Claude Code, OpenAI Codex, requirements definition, implementation review, test-driven verification, human oversight
+**Business & Finance**
 
-**Additional Tools:** Streamlit, Excel
+Commercial pricing · Financial reconciliation · Project coordination · ERP systems · Financial operations · Client service
 
-## Current Interests
+**Data & Analytics**
 
-Applied machine learning, AI engineering, reliable autonomous systems, fitness technology, sensor-data analysis, and data-driven applications.
+Python · pandas · SQL · SQLite · Excel · Streamlit · Time-series analysis · Data validation
+
+**Software Engineering**
+
+Git · GitHub Actions · Automated testing · API integration · Performance optimization · Event-driven systems
+
+**Applied AI**
+
+Claude Code · OpenAI Codex · AI-assisted software development · Workflow automation · Requirements engineering · Human oversight
+
+## Education
+
+- Bachelor of Management — University of Lethbridge
+- Business Administration Diploma — SAIT Polytechnic
+
+## Current Research Interests
+
+Financial technology, applied artificial intelligence, business process automation, quantitative research, data engineering and intelligent software systems.
 
 ---
 
-*The featured repositories contain standalone public demonstrations using synthetic data. Complete proprietary applications, sensitive operational details, real account information, and private research datasets are intentionally excluded.*
+*Public repositories contain standalone engineering demonstrations. Private research systems, proprietary intellectual property, credentials and sensitive operational information are intentionally excluded.*
